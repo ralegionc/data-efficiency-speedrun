@@ -1,0 +1,22 @@
+# Offline end-to-end demo config: tiny CPU model over the synthetic corpus.
+# Proves the whole pipeline runs. NOT a scientific configuration.
+arm: A0_baseline
+n_layer: 2
+n_head: 2
+n_embd: 64
+seq_len: 64
+vocab_size: 256
+batch_size: 8
+grad_accum: 1
+total_tokens: 600000
+muon_lr: 0.02
+adamw_lr: 0.003
+warmup_frac: 0.02
+cooldown_frac: 0.4
+eval_interval: 25
+eval_batches: 8
+log_interval: 200
+checkpoint_every_s: 120
+device: cpu
+amp: false
+data_dir: data/A0_baseline

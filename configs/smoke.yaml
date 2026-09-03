@@ -1,0 +1,19 @@
+# Tiny CPU config used only to prove the harness works end-to-end.
+arm: SMOKE
+n_layer: 2
+n_head: 2
+n_embd: 64
+seq_len: 64
+vocab_size: 256
+batch_size: 8
+grad_accum: 1
+total_tokens: 300000
+muon_lr: 0.02
+adamw_lr: 0.003
+eval_interval: 10
+eval_batches: 5
+log_interval: 20
+checkpoint_every_s: 5
+device: cpu
+amp: false
+data_dir: data/SMOKE

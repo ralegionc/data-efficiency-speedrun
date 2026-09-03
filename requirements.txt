@@ -1,0 +1,7 @@
+torch>=2.4
+numpy>=1.24
+tiktoken>=0.7
+pyyaml>=6.0
+matplotlib>=3.7
+datasets>=2.20      # streaming FineWeb
+transformers>=4.44  # week 3: fineweb-edu-classifier

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/
+runs/
+analysis/figures/
+!configs/val_pin.txt

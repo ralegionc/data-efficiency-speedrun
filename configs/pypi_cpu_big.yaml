@@ -1,0 +1,26 @@
+# Second rung of the model-scale ladder on the real corpus (~2.4M non-embedding
+# params vs ~0.9M for pypi_cpu.yaml). Writes to its own run dir so seeds do not
+# collide with the first rung.
+arm: A0_baseline
+n_layer: 4
+n_head: 4
+n_embd: 224
+seq_len: 256
+vocab_size: 8192
+batch_size: 8
+grad_accum: 1
+total_tokens: 900000
+muon_lr: 0.02
+adamw_lr: 0.0025
+weight_decay: 0.1
+warmup_frac: 0.03
+cooldown_frac: 0.4
+grad_clip: 1.0
+eval_interval: 15
+eval_batches: 6
+log_interval: 50
+checkpoint_every_s: 240
+device: cpu
+amp: false
+compile: false
+data_dir: data/A0_baseline

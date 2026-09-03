@@ -1,0 +1,18 @@
+# Second rung of the model ladder for the offline demo, so fig3 has 2 scales.
+arm: A0_baseline
+n_layer: 3
+n_head: 3
+n_embd: 96
+seq_len: 64
+vocab_size: 256
+batch_size: 8
+total_tokens: 600000
+muon_lr: 0.02
+adamw_lr: 0.003
+eval_interval: 25
+eval_batches: 8
+log_interval: 400
+checkpoint_every_s: 120
+device: cpu
+amp: false
+data_dir: data/A0_baseline

@@ -1,0 +1,24 @@
+# Pilot tier: ~10M non-embedding params, 200M tokens, ~15 min on 2xT4.
+# Sweep every arm here, 3 seeds, then promote survivors to main.yaml.
+arm: A0_baseline
+n_layer: 8
+n_head: 6
+n_embd: 384
+seq_len: 1024
+vocab_size: 50304
+batch_size: 16
+grad_accum: 2
+total_tokens: 200000000
+muon_lr: 0.02
+adamw_lr: 0.0018
+weight_decay: 0.1
+warmup_frac: 0.02
+cooldown_frac: 0.4
+eval_interval: 100
+eval_batches: 20
+log_interval: 25
+checkpoint_every_s: 300
+device: auto
+amp: true          # fp16 -- the T4 has NO bf16
+compile: false     # benchmark before enabling; flaky on Turing
+data_dir: data/A0_baseline
