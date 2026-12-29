@@ -84,7 +84,9 @@ it on that slice would have reported a speedup that is really distribution
 matching. This is the measurement error the frozen, unfiltered validation set
 exists to prevent, made visible.
 
-![slices](analysis/figures/fig4_slices.png)
+*(Figure: the slice comparison, `fig4_slices.png`. The figures are not committed, because
+`analysis/figures/` is generated. Rebuild them with `python -m analysis.figures --all`
+after a run.)*
 
 
 ## How to read this
@@ -101,6 +103,9 @@ exists to prevent, made visible.
 
 ## Figures
 
-![time to target](analysis/figures/fig1_time_to_target.png)
-![cost adjusted](analysis/figures/fig2_cost_adjusted.png)
-![scale](analysis/figures/fig3_scale.png)
+`python -m analysis.figures --all` writes three figures into `analysis/figures/`, which is
+not committed:
+
+- `fig1_time_to_target.png`, training time to the target loss per arm
+- `fig2_cost_adjusted.png`, the same with selection cost added in
+- `fig3_scale.png`, how the effect changes with model size
